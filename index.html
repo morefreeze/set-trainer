@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SET 训练游戏</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>SET 训练游戏</h1>
+      <p class="subtitle">27 张牌模式 · 固定颜色属性</p>
+    </header>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="label">已找到</span>
+        <span class="value" id="found-count">0</span>
+        <span class="total">/ <span id="total-sets">?</span></span>
+      </div>
+      <div class="stat">
+        <span class="label">用时</span>
+        <span class="value" id="timer">00:00</span>
+      </div>
+      <div class="stat">
+        <span class="label">提示</span>
+        <span class="value" id="hints-used">0</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="hint-btn" class="btn">💡 提示</button>
+      <button id="restart-btn" class="btn btn-secondary">🔄 重新开始</button>
+    </div>
+
+    <div id="message" class="message hidden"></div>
+
+    <div id="board" class="board"></div>
+
+    <div class="legend">
+      <h3>如何玩</h3>
+      <p>选择 <strong>3 张牌</strong>，使得每个属性（形状、数量、填充）要么<strong>全相同</strong>，要么<strong>全不同</strong>。</p>
+      <p>颜色固定为红色，只需关注 3 个属性。</p>
+    </div>
+
+    <footer>
+      <a href="https://morefreeze.github.io/2026/04/set-training.html">📖 阅读教程</a>
+      <span class="separator">|</span>
+      <a href="https://github.com/morefreeze/set-trainer" target="_blank">GitHub</a>
+    </footer>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
